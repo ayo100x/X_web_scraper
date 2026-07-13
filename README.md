@@ -19,7 +19,7 @@ Download ChromeDriver (for Selenium)
 If the webpage loads content dynamically (JavaScript), we need Selenium with ChromeDriver.
 
 Download ChromeDriver that matches your Google Chrome version:
-👉 Download ChromeDriver
+-> Download ChromeDriver
 
 Extract it and place it in the same folder as the script.
 
@@ -67,3 +67,4 @@ FEATURES OF THE x_web_scraper.py:
 
 
 
+DISCLAIMER! USE ETHICALLY, Arigato.
